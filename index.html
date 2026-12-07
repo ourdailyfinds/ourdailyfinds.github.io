@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our Daily Finds ✨ every product from our Reels</title>
+<meta name="description" content="Tap any product you saw in our Reels. Kitchen, clean home, car and pet finds in one place.">
+<meta name="theme-color" content="#2a1b5e">
+<meta property="og:title" content="Our Daily Finds ✨">
+<meta property="og:description" content="Every product from our Reels, in one place.">
+<style>
+:root{--ink:#16112e;--kitchen:#ff8a3d;--clean:#19c3ae;--car:#4c8dff;--pets:#ff5fa2;--joy:#ffd23f;--all:#b98cff}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;background:#1b1240;overflow-x:hidden}
+.bg{position:fixed;inset:0;z-index:-2;background:radial-gradient(120% 80% at 10% 0%,#ff7eb3 0%,transparent 55%),radial-gradient(90% 70% at 100% 20%,#7c5cff 0%,transparent 60%),radial-gradient(100% 80% at 50% 100%,#22d3c5 0%,transparent 60%),linear-gradient(160deg,#2a1b5e,#120c2c)}
+.blob{position:fixed;z-index:-1;border-radius:50%;filter:blur(40px);opacity:.55}
+.b1{width:260px;height:260px;background:#ffd23f;top:-60px;right:-60px}
+.b2{width:220px;height:220px;background:#ff5fa2;bottom:12%;left:-80px}
+.b3{width:180px;height:180px;background:#4c8dff;top:40%;right:-60px}
+@media (prefers-reduced-motion:no-preference){
+  .b1{animation:f1 14s ease-in-out infinite}.b2{animation:f2 17s ease-in-out infinite}.b3{animation:f1 19s ease-in-out infinite reverse}
+  @keyframes f1{50%{transform:translate(-40px,60px) scale(1.15)}}
+  @keyframes f2{50%{transform:translate(60px,-40px) scale(1.1)}}
+  .card{transition:transform .15s ease,box-shadow .15s ease}
+  .card:hover{transform:translateY(-3px)}
+}
+.wrap{max-width:540px;margin:0 auto;padding:28px 16px 56px}
+.profile{text-align:center}
+.avatar{width:104px;height:104px;margin:0 auto;border-radius:50%;display:grid;place-items:center;font-size:52px;background:conic-gradient(from 0deg,var(--kitchen),var(--joy),var(--clean),var(--car),var(--pets),var(--kitchen));padding:4px}
+.avatar span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:#1b1240;overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover}
+h1{margin:14px 0 4px;font-size:32px;font-weight:900;letter-spacing:-.02em;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.tag{margin:0;font-size:16px;font-weight:600;opacity:.92}
+.disc{margin:12px auto 0;max-width:420px;font-size:12.5px;line-height:1.4;opacity:.8}
+nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:22px 0 8px}
+nav a{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 16px;border-radius:999px;color:#fff;text-decoration:none;font-weight:800;background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.35);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+nav a::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
+nav a.on{background:var(--c);border-color:var(--c);color:var(--ink);box-shadow:0 8px 24px -6px var(--c)}
+nav a.on::before{background:var(--ink)}
+nav a:focus-visible,.card:focus-visible{outline:3px solid #fff;outline-offset:3px}
+section{margin-top:26px}
+.sh{display:flex;align-items:center;gap:12px;margin:0 0 12px}
+.sh .ic{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--c);font-size:24px;overflow:hidden;box-shadow:0 8px 22px -8px var(--c)}
+.sh .ic img{width:100%;height:100%;object-fit:cover}
+.sh h2{margin:0;font-size:21px;font-weight:900}
+.sh small{display:block;font-size:12.5px;font-weight:600;opacity:.75}
+.card{display:flex;align-items:center;gap:14px;margin:12px 0;padding:14px;min-height:80px;border-radius:22px;text-decoration:none;color:var(--ink);background:rgba(255,255,255,.92);border:2px solid rgba(255,255,255,.9);box-shadow:0 10px 30px -12px rgba(0,0,0,.5),inset 0 -4px 0 var(--c)}
+.card:active{transform:scale(.98)}
+.emo{flex:none;display:grid;place-items:center;width:58px;height:58px;border-radius:18px;font-size:30px;background:linear-gradient(135deg,var(--c),#fff 140%)}
+.txt{min-width:0}
+.txt b{display:block;font-size:17px;line-height:1.25}
+.txt small{display:block;margin-top:3px;font-size:14px;color:#4a4560}
+.go{margin-left:auto;flex:none;font-weight:900;font-size:14px;color:var(--ink);background:var(--joy);border-radius:999px;padding:9px 13px;box-shadow:0 4px 0 #c9a100}
+.new{display:inline-block;margin-left:6px;font-size:10.5px;font-style:normal;font-weight:900;letter-spacing:.04em;color:#fff;background:linear-gradient(90deg,#ff5fa2,#7c5cff);border-radius:999px;padding:3px 8px;vertical-align:middle}
+footer{margin-top:34px;text-align:center;font-size:12px;opacity:.7}
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<main class="wrap">
+  <div class="profile">
+    <div class="avatar"><span id="avatar">✨</span></div>
+    <h1>Our Daily Finds</h1>
+    <p class="tag">Saw it in a Reel? Tap it here 👇</p>
+    <p class="disc">#ad · As an Amazon Associate I earn from qualifying purchases. Prices and availability are shown on Amazon.</p>
+  </div>
+  <nav id="tabs" aria-label="Categories"></nav>
+  <div id="list"></div>
+  <footer>Links open the product on Amazon.com · Updated every time we post</footer>
+</main>
+<script>
+const TAG = 'smartfind04c6-20';
+// logo: optional image file in /img (e.g. 'kitchen.png'); falls back to the emoji.
+const SECTIONS = [
+  {id:'kitchen', name:'Kitchen', emo:'🍳', color:'var(--kitchen)', handle:'@smart.kitchen.finds.shop', logo:'kitchen.jpg'},
+  {id:'clean',   name:'Clean Home', emo:'🫧', color:'var(--clean)', handle:'@satisfying.clean.home.shop', logo:'clean.jpg'},
+  {id:'car',     name:'Car', emo:'🚗', color:'var(--car)', handle:'@car.hacks.hq.shop', logo:'car.jpg'},
+  {id:'pets',    name:'Pets', emo:'🐾', color:'var(--pets)', handle:'@paw.some.finds.shop', logo:'pets.jpg'}
+];
+const AVATAR = 'avatar.jpg'; // optional 'avatar.png'
+// Newest first inside each section. Only products from our own videos.
+const PRODUCTS = [
+  {s:'kitchen', asin:'B07WD8MF7W', emo:'🐧', name:'Penguin egg holder', note:'Boil, store and serve 6 eggs', isNew:true},
+  {s:'kitchen', asin:'B0764HS4SL', emo:'🥗', name:'Fullstar Pro 4-in-1 chopper', note:'Dice veggies straight into the box'},
+  {s:'kitchen', asin:'B0CSZ7WBYW', emo:'🍟', name:'Ninja air fryer (5 qt)', note:'Air fry, roast, reheat, dehydrate'},
+  {s:'clean',   asin:'B0DJMP6T3N', emo:'🧽', name:'BISSELL Little Green Mini', note:'Spills out of rugs, couches and car seats'},
+  {s:'car',     asin:'B0CS3B7MD8', emo:'🛞', name:'AstroAI L7 tire inflator', note:'Set the PSI, it stops by itself'},
+  {s:'pets',    asin:'B0DJMP6T3N', emo:'🐶', name:'BISSELL Little Green Mini', note:'Lifts pet stains from carpet and dog beds'}
+];
+const el = (t, a = {}, kids = []) => { const n = document.createElement(t); Object.entries(a).forEach(([k, v]) => k === 'text' ? n.textContent = v : n.setAttribute(k, v)); kids.forEach((c) => n.append(c)); return n; };
+const icon = (src, emo) => { if (!src) return document.createTextNode(emo); const i = el('img', {src, alt:''}); i.onerror = () => i.replaceWith(document.createTextNode(emo)); return i; };
+if (AVATAR) document.getElementById('avatar').replaceChildren(icon(AVATAR, '✨'));
+const tabs = document.getElementById('tabs'), list = document.getElementById('list');
+const allTab = el('a', {href:'#all', text:'All finds'}); allTab.style.setProperty('--c', 'var(--all)'); tabs.append(allTab);
+SECTIONS.forEach((s) => {
+  const items = PRODUCTS.filter((p) => p.s === s.id);
+  const t = el('a', {href:'#' + s.id, text:s.name}); t.style.setProperty('--c', s.color); tabs.append(t);
+  if (!items.length) return;
+  const sec = el('section', {id:s.id}); sec.style.setProperty('--c', s.color);
+  sec.append(el('div', {class:'sh'}, [el('div', {class:'ic'}, [icon(s.logo, s.emo)]), el('div', {}, [el('h2', {text:s.name + ' finds'}), el('small', {text:s.handle})])]));
+  items.forEach((p) => {
+    const b = el('b', {text:p.name}); if (p.isNew) b.append(el('i', {class:'new', text:'NEW'}));
+    sec.append(el('a', {class:'card', href:`https://www.amazon.com/dp/${p.asin}?tag=${TAG}`, target:'_blank', rel:'nofollow sponsored noopener'}, [
+      el('div', {class:'emo', text:p.emo}), el('div', {class:'txt'}, [b, el('small', {text:p.note})]), el('div', {class:'go', text:'Shop ›'})
+    ]));
+  });
+  list.append(sec);
+});
+function show() {
+  const id = (location.hash || '#all').slice(1);
+  document.querySelectorAll('section').forEach((s) => { s.hidden = !(id === 'all' || s.id === id); });
+  document.querySelectorAll('nav a').forEach((a) => a.classList.toggle('on', a.getAttribute('href') === '#' + id));
+}
+addEventListener('hashchange', show); show();
+</script>
+</body>
+</html>
