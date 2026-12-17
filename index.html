@@ -3,11 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Our Daily Finds ✨ every product from our Reels</title>
-<meta name="description" content="Tap any product you saw in our Reels. Kitchen, clean home, car and pet finds in one place.">
+<title>Our Daily Finds: Every Product From Our Reels</title>
+<meta name="description" content="Find every kitchen, clean home, car and pet product from our Reels in one place. Tap a product to see it on Amazon. We earn from qualifying purchases.">
+<link rel="canonical" href="https://ourdailyfinds.github.io/">
 <meta name="theme-color" content="#2a1b5e">
-<meta property="og:title" content="Our Daily Finds ✨">
-<meta property="og:description" content="Every product from our Reels, in one place.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ourdailyfinds.github.io/">
+<meta property="og:title" content="Our Daily Finds: Every Product From Our Reels">
+<meta property="og:description" content="Kitchen, clean home, car and pet finds from our Reels, in one place.">
+<meta property="og:image" content="https://ourdailyfinds.github.io/avatar.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Our Daily Finds: Every Product From Our Reels">
+<meta name="twitter:description" content="Kitchen, clean home, car and pet finds from our Reels, in one place.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Our Daily Finds","url":"https://ourdailyfinds.github.io/","description":"Kitchen, clean home, car and pet products shown in our Reels, with links to Amazon."}</script>
 <style>
 :root{--ink:#16112e;--kitchen:#ff8a3d;--clean:#19c3ae;--car:#4c8dff;--pets:#ff5fa2;--joy:#ffd23f;--all:#b98cff}
 *{box-sizing:border-box}
@@ -81,6 +89,7 @@ const SECTIONS = [
 const AVATAR = 'avatar.jpg'; // optional 'avatar.png'
 // Newest first inside each section. Only products from our own videos.
 const PRODUCTS = [
+  {s:'kitchen', asin:'B0HNK7S9KL', emo:'🐘', name:'Elephant food fan for toddlers', note:'Clips on the bowl, blows on each spoonful', isNew:true},
   {s:'kitchen', asin:'B082314NFL', emo:'☕', name:'Zulay handheld milk frother', note:'Cafe-style foam at home in about 15 seconds', isNew:true},
   {s:'clean',   asin:'B081T7N948', emo:'✨', name:'PULIDIKI cleaning gel', note:'Press, pull, and the dust comes out of vents', isNew:true},
   {s:'car',     asin:'B084RQKLV8', emo:'🚗', name:'CERAKOTE headlight restoration kit', note:'Clear foggy headlights, no power tools', isNew:true},
