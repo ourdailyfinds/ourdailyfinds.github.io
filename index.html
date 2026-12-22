@@ -75,7 +75,7 @@ footer{margin-top:34px;text-align:center;font-size:12px;opacity:.7}
   </div>
   <nav id="tabs" aria-label="Categories"></nav>
   <div id="list"></div>
-  <footer>Links open the product on Amazon.com · Updated every time we post</footer>
+  <footer>Finds open on Amazon.com · Our Shop items open in our own store · Updated every time we post</footer>
 </main>
 <script>
 const TAG = 'smartfind04c6-20';
@@ -84,11 +84,14 @@ const SECTIONS = [
   {id:'kitchen', name:'Kitchen', emo:'🍳', color:'var(--kitchen)', handle:'@smart.kitchen.finds.shop', logo:'kitchen.jpg'},
   {id:'clean',   name:'Clean Home', emo:'🫧', color:'var(--clean)', handle:'@satisfying.clean.home.shop', logo:'clean.jpg'},
   {id:'car',     name:'Car', emo:'🚗', color:'var(--car)', handle:'@car.hacks.hq.shop', logo:'car.jpg'},
-  {id:'pets',    name:'Pets', emo:'🐾', color:'var(--pets)', handle:'@paw.some.finds.shop', logo:'pets.jpg'}
+  {id:'pets',    name:'Pets', emo:'🐾', color:'var(--pets)', handle:'@paw.some.finds.shop', logo:'pets.jpg'},
+  {id:'shop',    name:'Our Shop', emo:'💝', color:'#ff5fa2', handle:'Tiny Joy Finds · @tiny.joy.finds.shop', logo:''}
 ];
 const AVATAR = 'avatar.jpg'; // optional 'avatar.png'
 // Newest first inside each section. Only products from our own videos.
+// Own-store items use url (no affiliate tag); Amazon items use asin.
 const PRODUCTS = [
+  {s:'shop', url:'https://tinyjoyfinds.myshopify.com/products/leopard-heart-hoodie', emo:'🐆', name:'Leopard heart hoodie', note:'Valentine\u2019s hoodie, white or black, S to 5XL', isNew:true},
   {s:'kitchen', asin:'B0HNK7S9KL', emo:'🐘', name:'Elephant food fan for toddlers', note:'Clips on the bowl, blows on each spoonful', isNew:true},
   {s:'kitchen', asin:'B082314NFL', emo:'☕', name:'Zulay handheld milk frother', note:'Cafe-style foam at home in about 15 seconds', isNew:true},
   {s:'clean',   asin:'B081T7N948', emo:'✨', name:'PULIDIKI cleaning gel', note:'Press, pull, and the dust comes out of vents', isNew:true},
@@ -116,7 +119,8 @@ SECTIONS.forEach((s) => {
   sec.append(el('div', {class:'sh'}, [el('div', {class:'ic'}, [icon(s.logo, s.emo)]), el('div', {}, [el('h2', {text:s.name + ' finds'}), el('small', {text:s.handle})])]));
   items.forEach((p) => {
     const b = el('b', {text:p.name}); if (p.isNew) b.append(el('i', {class:'new', text:'NEW'}));
-    sec.append(el('a', {class:'card', href:`https://www.amazon.com/dp/${p.asin}?tag=${TAG}`, target:'_blank', rel:'nofollow sponsored noopener'}, [
+    const link = p.url ? {href:p.url, rel:'noopener'} : {href:`https://www.amazon.com/dp/${p.asin}?tag=${TAG}`, rel:'nofollow sponsored noopener'};
+    sec.append(el('a', {class:'card', href:link.href, target:'_blank', rel:link.rel}, [
       el('div', {class:'emo', text:p.emo}), el('div', {class:'txt'}, [b, el('small', {text:p.note})]), el('div', {class:'go', text:'Shop ›'})
     ]));
   });
